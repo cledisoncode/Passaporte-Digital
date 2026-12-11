@@ -4,7 +4,7 @@
 <br>
 
 <div left>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" width="600" />
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 </div>
@@ -32,7 +32,7 @@
 
 <p>A interface foi desenvolvida para desktop e dispositivos móveis, com os principais recursos adaptados a diferentes tamanhos de tela. Também oferece modos claro e escuro, permitindo que cada pessoa escolha a aparência mais confortável. As cores vibrantes e os cartões organizam as informações e ajudam os estudantes a acompanhar seu progresso.</p>
 
-<img src="assets/interface_tela_mobile_parte1.jpeg" />
+<img src="assets/interface_tela_mobile_parte1.jpeg" width="600" />
 <img src="assets/interface_tela_mobile_parte2.jpeg" />
 <img src="assets/interface_tela_mobile_parte3jpeg" />
 
