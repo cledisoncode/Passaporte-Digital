@@ -30,9 +30,10 @@
 
 <br><br>
 
-<p>A interface foi desenhada para desktop e dispositivos móveis, mantendo os principais recursos acessíveis em diferentes tamanhos de tela. O visual escuro, os destaques em cores vivas e os cartões organizam as informações e ajudam o estudante a reconhecer seu progresso.</p>
+<p>A interface foi desenvolvida para desktop e dispositivos móveis, com os principais recursos adaptados a diferentes tamanhos de tela. Também oferece modos claro e escuro, permitindo que cada pessoa escolha a aparência mais confortável. As cores vibrantes e os cartões organizam as informações e ajudam os estudantes a acompanhar seu progresso.</p>
 
-<img src""
+<img src="assets/interface_mobile_parte1.png" />
+<img src="assets/interface_mobile_parte2.png" />
 
 
 
