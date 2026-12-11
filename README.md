@@ -14,7 +14,7 @@
 
 <p>Na tela inicial, o estudante pode consultar o progresso nos módulos e ver as insígnias conquistadas. Cada insígnia representa um tema trabalhado nas oficinas, como inclusão digital, produtividade digital e empregabilidade, segurança digital e privacidade, inteligência artificial na prática, pensamento computacional, acessibilidade e sustentabilidade.</p
                                                                                                                                                                                                                           <br>                                                                                                                                                                                                                      <br>
-                                                                                                                                                                                                                         <img src="assets/interface_tela_grande_parte1.png" width="600" />
+                                                                                                                                                                                                                         <img src="assets/interface_tela_grande_parte1.png" />
 <img src="assets/insignias.png" />                                                                                                                                                                                                                       
 
 <br>
@@ -32,7 +32,7 @@
 
 <p>A interface foi desenvolvida para desktop e dispositivos móveis, com os principais recursos adaptados a diferentes tamanhos de tela. Também oferece modos claro e escuro, permitindo que cada pessoa escolha a aparência mais confortável. As cores vibrantes e os cartões organizam as informações e ajudam os estudantes a acompanhar seu progresso.</p>
 
-<img src="assets/interface_tela_mobile_parte1.jpeg" width="400" />
+<img src="assets/interface_tela_mobile_parte1.jpeg" width="350" height="300" />
 <img src="assets/interface_tela_mobile_parte2.jpeg" />
 <img src="assets/interface_tela_mobile_parte3jpeg" />
 
