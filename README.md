@@ -8,13 +8,23 @@
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 </div>
-
 <br>
+
 <p>O Passaporte Digital LTD é uma plataforma criada para apoiar as oficinas do Laboratório de Tecnologia e Desenvolvimento. A proposta é ajudar os estudantes a acompanhar sua participação e visualizar as competências digitais exploradas ao longo das atividades.</p>
 
-
 <p>Na tela inicial, o estudante pode consultar o progresso nos módulos e ver as insígnias conquistadas. Cada insígnia representa um tema trabalhado nas oficinas, como inclusão digital, produtividade digital e empregabilidade, segurança digital e privacidade, inteligência artificial na prática, pensamento computacional, acessibilidade e sustentabilidade.</p
-                                                                                                                                                                                                                               <br>           
-                                                                                                                                                                                                                            
+                                                                                                                                                                                                                          <br>                                                                                                                                                                                                                      <br>
+                                                                                                                                                                                                                         <img src="assets/interface_tela_grande_parte1.png"/>
 
-<img src="assets/interface_tela_grande_parte1.png"/>
+<br>
+<br>
+
+<p>
+  A plataforma também inclui uma área para confirmar presença e avaliar cada oficina. A navegação dá acesso à galeria de insígnias, ao registro de participação, às informações de contato e a uma apresentação do LTD.
+</p>
+
+<br><br>
+
+<img src="assets/interface_tela_grande_parte2.png" />
+
+
