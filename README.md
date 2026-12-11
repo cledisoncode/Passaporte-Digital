@@ -37,7 +37,8 @@
   <img src="assets/interface_versao_clara_parte1.jpeg" width="350"/>
   <img src="assets/interface_tela_mobile_parte2.jpeg"  width="350"/>
   <img src="assets/interface_versao_clara_parte2.jpeg" width="350"/>
-  <img src="assets/interface_tela_mobile_parte3jpeg" width="350"/>
+  <img src="assets/interface_tela_mobile_parte3.jpeg" width="350"/>
+  <img src="assets/interface_versao_clara_parte3.jpeg" width="350"/>
 </div>
 
 
