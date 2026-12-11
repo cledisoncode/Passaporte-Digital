@@ -15,6 +15,7 @@
 <p>Na tela inicial, o estudante pode consultar o progresso nos módulos e ver as insígnias conquistadas. Cada insígnia representa um tema trabalhado nas oficinas, como inclusão digital, produtividade digital e empregabilidade, segurança digital e privacidade, inteligência artificial na prática, pensamento computacional, acessibilidade e sustentabilidade.</p
                                                                                                                                                                                                                           <br>                                                                                                                                                                                                                      <br>
                                                                                                                                                                                                                          <img src="assets/interface_tela_grande_parte1.png"/>
+<img src="assets/insignias.png" />                                                                                                                                                                                                                       
 
 <br>
 <br>
@@ -26,5 +27,13 @@
 <br><br>
 
 <img src="assets/interface_tela_grande_parte2.png" />
+
+<br><br>
+
+<p>A interface foi desenhada para desktop e dispositivos móveis, mantendo os principais recursos acessíveis em diferentes tamanhos de tela. O visual escuro, os destaques em cores vivas e os cartões organizam as informações e ajudam o estudante a reconhecer seu progresso.</p>
+
+<img src""
+
+
 
 
