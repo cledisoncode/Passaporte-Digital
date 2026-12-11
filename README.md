@@ -32,7 +32,7 @@
 
 <p>A interface foi desenvolvida para desktop e dispositivos móveis, com os principais recursos adaptados a diferentes tamanhos de tela. Também oferece modos claro e escuro, permitindo que cada pessoa escolha a aparência mais confortável. As cores vibrantes e os cartões organizam as informações e ajudam os estudantes a acompanhar seu progresso.</p>
 
-<div left gap-2>
+<div left gap-5>
   <img src="assets/interface_tela_mobile_parte1.jpeg" width="350" />
   <img src="assets/interface_versao_clara_parte1.jpeg" width="350"/>
   <hr>
