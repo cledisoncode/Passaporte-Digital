@@ -10,7 +10,7 @@
 </div>
 <br>
 
-<p weight="10">O Passaporte Digital LTD é uma plataforma criada para apoiar as oficinas do Laboratório de Tecnologia e Desenvolvimento. A proposta é ajudar os estudantes a acompanhar sua participação e visualizar as competências digitais exploradas ao longo das atividades.</p>
+###<p>O Passaporte Digital LTD é uma plataforma criada para apoiar as oficinas do Laboratório de Tecnologia e Desenvolvimento. A proposta é ajudar os estudantes a acompanhar sua participação e visualizar as competências digitais exploradas ao longo das atividades.</p>
 
 <p>Na tela inicial, o estudante pode consultar o progresso nos módulos e ver as insígnias conquistadas. Cada insígnia representa um tema trabalhado nas oficinas, como inclusão digital, produtividade digital e empregabilidade, segurança digital e privacidade, inteligência artificial na prática, pensamento computacional, acessibilidade e sustentabilidade.</p
                                                                                                                                                                                                                           <br>                                                                                                                                                                                                                      <br>
