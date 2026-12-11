@@ -15,6 +15,7 @@
 <p>Na tela inicial, o estudante pode consultar o progresso nos módulos e ver as insígnias conquistadas. Cada insígnia representa um tema trabalhado nas oficinas, como inclusão digital, produtividade digital e empregabilidade, segurança digital e privacidade, inteligência artificial na prática, pensamento computacional, acessibilidade e sustentabilidade.</p
                                                                                                                                                                                                                           <br>                                                                                                                                                                                                                      <br>
                                                                                                                                                                                                                          <img src="assets/interface_tela_grande_parte1.png" />
+<hr>                                                                                                                                                                                                                   <
 <img src="assets/insignias.png" />                                                                                                                                                                                                                       
 
 <br>
